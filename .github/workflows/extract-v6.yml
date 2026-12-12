@@ -1,0 +1,32 @@
+name: Extract ToolSphere v6
+on:
+  push:
+    paths: ['toolsphere-site-v6.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace repo contents with zip
+        run: |
+          set -e
+          test -f toolsphere-site-v6.zip
+          mkdir -p /tmp/site
+          unzip -q toolsphere-site-v6.zip -d /tmp/site
+          test -f /tmp/site/index.html
+          if [ ! -f /tmp/site/CNAME ] && [ -f CNAME ]; then cp CNAME /tmp/site/CNAME; fi
+          if [ ! -f /tmp/site/.nojekyll ] && [ -f .nojekyll ]; then cp .nojekyll /tmp/site/.nojekyll; fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a /tmp/site/. .
+          rm -rf __MACOSX .DS_Store
+          ls -la
+      - name: Commit extracted site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy ToolSphere v6 (Hani fully English)"
+          git push
