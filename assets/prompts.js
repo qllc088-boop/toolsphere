@@ -6,7 +6,7 @@
       var box=btn.closest(".prompt-box"),pre=box?box.querySelector(".prompt-text"):null;
       if(!pre)return;
       var text=pre.textContent;
-      function done(){btn.textContent="Copied ✓";setTimeout(function(){btn.textContent="Copy prompt"},2000);
+      function done(){btn.textContent="Copied ✓";setTimeout(function(){btn.textContent="Copy master prompt"},2000);
         var t=document.getElementById("toast");if(t){t.textContent="Prompt copied to clipboard";t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2200)}}
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()})}else{fallback()}
       function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){btn.textContent="Select and copy manually"}document.body.removeChild(ta)}
