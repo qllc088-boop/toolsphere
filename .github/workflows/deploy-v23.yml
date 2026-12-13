@@ -1,0 +1,45 @@
+name: Deploy ToolSphere v23
+
+on:
+  push:
+    paths:
+      - ".github/workflows/deploy-v23.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v23 zip into repo root
+        run: |
+          set -e
+          rm -rf /tmp/extract && mkdir -p /tmp/extract
+          unzip -o toolsphere-site-v23.zip -d /tmp/extract
+          echo "--- zip contents (top levels) ---"
+          find /tmp/extract -maxdepth 2 | head -n 100
+          if [ -f /tmp/extract/index.html ]; then
+            SRC=/tmp/extract
+          else
+            SRC=$(dirname "$(find /tmp/extract -maxdepth 3 -name index.html | head -n 1)")
+          fi
+          echo "Source dir: $SRC"
+          test -f "$SRC/index.html"
+          cp -a "$SRC"/. ./
+          rm -f toolsphere-site-v23.zip
+          ls -la | head -n 50
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -n 100
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Deploy ToolSphere v23"
+            git push
+          fi
