@@ -1,0 +1,38 @@
+name: Deploy ToolSphere v18 one-time
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/deploy-v18.yml"
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v18 zip into root
+        run: |
+          set -e
+          mkdir -p /tmp/v18
+          unzip -o toolsphere-site-v18.zip -d /tmp/v18
+          SRC=/tmp/v18
+          if [ ! -f "$SRC/index.html" ]; then
+            COUNT=$(find /tmp/v18 -mindepth 1 -maxdepth 1 -type d | wc -l)
+            if [ "$COUNT" = "1" ]; then
+              SRC=$(find /tmp/v18 -mindepth 1 -maxdepth 1 -type d)
+            fi
+          fi
+          echo "Source dir: $SRC"
+          ls -la "$SRC"
+          rsync -a "$SRC"/ ./
+          rm -f toolsphere-site-v18.zip
+          rm -f .github/workflows/deploy-v18.yml
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Deploy ToolSphere v18" || echo "No changes to commit"
+          git push
