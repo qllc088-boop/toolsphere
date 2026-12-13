@@ -1,0 +1,31 @@
+name: Deploy v16
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-v16.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v16 and clean up
+        run: |
+          set -e
+          unzip -o toolsphere-site-v16.zip
+          rm -f toolsphere-site-v16.zip
+          rm -rf __MACOSX
+          for d in toolsphere-site-v16 toolsphere-site site; do
+            if [ -f "$d/index.html" ]; then
+              cp -a "$d"/. .
+              rm -rf "$d"
+            fi
+          done
+          rm -f .github/workflows/deploy-v16.yml
+          ls -la
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy ToolSphere v16"
+          git push
