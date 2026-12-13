@@ -1,0 +1,31 @@
+name: Deploy ToolSphere v20
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-v20.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v20 zip to root and clean up
+        run: |
+          set -e
+          rm -rf /tmp/v20 && mkdir -p /tmp/v20
+          unzip -o toolsphere-site-v20.zip -d /tmp/v20
+          SRC=/tmp/v20
+          count=$(find /tmp/v20 -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ]; then
+            only=$(find /tmp/v20 -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ] && [ -f "$only/index.html" ]; then SRC="$only"; fi
+          fi
+          cp -a "$SRC"/. .
+          rm -f toolsphere-site-v20.zip .github/workflows/deploy-v20.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy ToolSphere v20 (dark mode fix)" || echo "No changes to commit"
+          git push
