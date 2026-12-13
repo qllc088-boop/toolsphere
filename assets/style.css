@@ -55,3 +55,5 @@ section.block{padding:24px 0}
 .badge-pop{background:#b45309}
 .hero h1 .hl,.rot{background:none;-webkit-background-clip:initial;color:var(--accent)}
 .tag{background:var(--surface2);color:var(--muted)}
+
+.quick a{color:var(--accent);background:var(--accent-soft);border-color:var(--line)}.quick{color:var(--ink)}
