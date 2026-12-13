@@ -83,3 +83,26 @@ section.block{padding:24px 0}
 
 
 .quick a{color:#4c1d95 !important;background:#efe9fd !important;border:1px solid #d8ccf5 !important}.quick{color:var(--ink) !important}@media(max-width:820px){.calc{margin-bottom:84px}}
+
+/* v14 homepage: calculator upar, khaali jagha khatam, hero picture removed */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;padding:20px 0 12px}
+.intro>div{min-width:0}
+.intro h1{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;margin:0 0 10px}
+.intro p.sub{color:var(--muted);font-size:1rem;max-width:620px;margin:0}
+.intro .searchbox{margin:18px 0 0;max-width:560px}
+.intro .quick{justify-content:flex-start;margin-top:14px}
+.intro .calc{justify-self:end;width:100%;max-width:360px;margin:0}
+@media(max-width:820px){
+.intro{display:flex;flex-direction:column;gap:14px;padding:14px 0 8px}
+.intro>div{display:contents}
+.intro h1{order:1;font-size:1.55rem;margin:0}
+.intro .calc{order:2;max-width:none;justify-self:stretch;padding:14px;margin-bottom:6px}
+.intro p.sub{order:3}
+.intro .searchbox{order:4;margin-top:4px;max-width:none;width:100%}
+.intro .quick{order:5;margin-top:2px}
+.calc-display{min-height:60px;padding:9px 12px;margin-bottom:10px}
+.calc-main{font-size:1.65rem}
+.calc-keys{gap:7px}
+.calc-keys button{min-height:48px;font-size:1.08rem}
+.calc-hint{margin-top:8px}
+}
