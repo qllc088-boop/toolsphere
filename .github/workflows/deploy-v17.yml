@@ -1,0 +1,39 @@
+name: Deploy v17
+on:
+  push:
+    paths:
+      - '.github/workflows/deploy-v17.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v17 into root
+        run: |
+          set -e
+          mkdir -p _extract
+          unzip -o toolsphere-site-v17.zip -d _extract
+          rm -rf _extract/__MACOSX
+          if [ ! -f _extract/index.html ]; then
+            count=$(find _extract -mindepth 1 -maxdepth 1 | wc -l)
+            if [ "$count" = "1" ]; then
+              inner=$(find _extract -mindepth 1 -maxdepth 1 -type d)
+              if [ -n "$inner" ]; then
+                shopt -s dotglob
+                mv "$inner"/* _extract/
+                rmdir "$inner"
+              fi
+            fi
+          fi
+          ls -la _extract
+          test -f _extract/index.html
+          cp -a _extract/. .
+          rm -rf _extract toolsphere-site-v17.zip .github/workflows/deploy-v17.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Deploy ToolSphere v17" || echo "No changes to commit"
+          git push
