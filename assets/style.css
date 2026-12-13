@@ -106,3 +106,25 @@ section.block{padding:24px 0}
 .calc-keys button{min-height:48px;font-size:1.08rem}
 .calc-hint{margin-top:8px}
 }
+
+/* Home Photo to PDF box (v15) */
+.intro{grid-template-columns:minmax(0,1fr) 340px 340px;gap:20px}
+.intro .calc{max-width:340px}
+.photobox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);max-width:340px;width:100%;justify-self:end}
+.photobox h2{font-size:1.05rem;margin:0 0 6px}
+.photo-sub{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+.hp-drop{border:2px dashed var(--line);border-radius:12px;padding:26px 14px;text-align:center;color:var(--muted);cursor:pointer;background:var(--bg);font-size:.92rem}
+.hp-drop b{color:var(--accent);display:block;font-size:1rem;margin-bottom:4px}
+.hp-drop:hover,.hp-drop.over{border-color:var(--accent);color:var(--accent)}
+.hp-list{margin-top:10px;display:grid;gap:8px}
+.hp-item{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:6px 8px;font-size:.85rem}
+.hp-item img{width:44px;height:44px;object-fit:cover;border-radius:7px}
+.hp-item .hp-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hp-item button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;min-width:40px;min-height:40px;cursor:pointer;font-size:1rem}
+.hp-make{width:100%;margin-top:12px;min-height:52px;font-size:1rem}
+.hp-make:disabled{opacity:.45;cursor:not-allowed}
+.hp-msg{color:var(--muted);font-size:.85rem;margin:10px 0 0;text-align:center;min-height:1.2em}
+.hp-msg.err{color:var(--bad)}
+.hp-more{display:block;text-align:center;margin-top:10px;font-size:.88rem;font-weight:600}
+@media(min-width:821px) and (max-width:1100px){.intro{grid-template-columns:1fr 1fr}.intro>div{grid-column:1/-1}.intro .calc,.photobox{max-width:none;justify-self:stretch}}
+@media(max-width:820px){.intro .photobox{order:3;max-width:none;justify-self:stretch;padding:14px}.intro p.sub{order:4}.intro .searchbox{order:5}.intro .quick{order:6}.hp-drop{padding:30px 14px}}
