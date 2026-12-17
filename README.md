@@ -19,3 +19,4 @@ Free online tools that run in your browser — no signup, no upload, no watermar
 - [Mujahid Business Solutions](https://qllc088-boop.github.io/mujahid-trade/)
 - [LapDubai — Bulk Used Laptops in Dubai](https://qllc088-boop.github.io/lapdubai/)
 - [Grand Events — Event Setup](https://qllc088-boop.github.io/event-website/)
+- [Rahma Foundation — Read Quran Online](https://www.theholyquran.site/)
