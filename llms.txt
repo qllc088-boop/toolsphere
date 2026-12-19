@@ -1,0 +1,21 @@
+# ToolSphere
+
+> ToolSphere (https://toolsphere.site) offers 69 free browser-based online tools, 14 calculators, 38 copy-paste AI master prompts and original guides. No sign-up, no watermark; files stay in the visitor's browser.
+
+## Main sections
+- [Free Online Tools](https://toolsphere.site/): passport photo maker, photo to PDF, image compressor, QR generator and more.
+- [AI Master Prompts](https://toolsphere.site/prompts/): 38 free copy-paste prompts for image, video, website, app, game and business.
+- [Calculators](https://toolsphere.site/calculators/): EMI, UAE gratuity, VAT, BMI, age, percentage and unit converters.
+- [Guides and Articles](https://toolsphere.site/articles/): original step-by-step guides for documents, photos and forms.
+
+## Popular tools
+- [Passport Photo Maker](https://toolsphere.site/tool/passport-photo/)
+- [Photo to PDF Converter](https://toolsphere.site/tool/photo-to-pdf/)
+- [Compress Image to KB](https://toolsphere.site/tool/resize-to-kb/)
+- [QR Code Generator](https://toolsphere.site/tool/qr-generator/)
+- [WhatsApp Link Generator](https://toolsphere.site/tool/whatsapp-link/)
+
+## About
+- [About ToolSphere](https://toolsphere.site/about/)
+- [Contact](https://toolsphere.site/contact/)
+- Sitemap: https://toolsphere.site/sitemap.xml
