@@ -87,6 +87,21 @@ PHASE 4 — PUBLISH: Mobile controls check, full-screen button, title and descri
 - Does nitro feel powerful?
 Fix anything that fails, then reply.</pre></div>
 <p class="note">Replace the parts in [BRACKETS] with your own details before sending. This master prompt was written by ToolSphere and is free to use for your own projects.</p></section>
+<section class="block">
+<h2>What makes a browser racing game feel fast</h2>
+<p>Speed in a 2D racer is an illusion built from three things: the road moving faster than the scenery, objects at the roadside passing in layers, and sound that rises with acceleration. Tell the AI exactly that. Ask for a pseudo-3D road or a vertical scrolling track, roadside objects on both sides, and a speedometer that climbs — players forgive simple graphics instantly if the sense of speed is right, and abandon pretty games that feel slow within one lap.</p>
+<h2>Controls that work on phone and keyboard</h2>
+<p>Specify both from the start: arrow keys or A/D to steer and up arrow to accelerate on a computer, and large left/right touch zones plus an on-screen accelerator on a phone. Steering should ease the car across lanes rather than teleport it, and a small tilt or lean sells the movement. Add one forgiving rule for beginners — brushing a rival car slows you briefly instead of ending the race — because instant game-over is the main reason casual players close a racing game and never return.</p>
+<h2>Opponents, laps and a finish worth reaching</h2>
+<p>Give the race a shape: three laps, a countdown start, position shown as &quot;3rd of 8&quot;, and rival cars that are beatable in the first race and faster in later ones. Rubber-banding — rivals easing off when far ahead and pushing when behind — keeps the finish close and exciting, but cap it so a good driver still wins. Coins or stars on the track give slower players a second goal and a reason to replay a track they have already won.</p>
+<h2>Tracks and unlocks without new code</h2>
+<p>Design tracks as data, not separate programs: each track is a list of curves, hills, length and scenery colours. One engine plus five track definitions — city, desert, night, snow, beach — feels like five games for the price of one, and the prompt should ask for exactly that structure. Unlock the next track by finishing position, and let players repaint their car with coins; cosmetic unlocks never break game balance.</p>
+<h3>2D top-down or pseudo-3D road?</h3>
+<p>Pseudo-3D feels faster and looks more impressive in thumbnails; top-down is easier to control on small phones. For portals and sharing, pseudo-3D usually wins more clicks.</p>
+<h3>How long should one race last?</h3>
+<p>Sixty to ninety seconds. Long enough for a comeback, short enough that &quot;one more race&quot; is an easy yes — the loop that builds returning players.</p>
+<h2>Related guides and tools</h2><ul><li><a href="/prompt/html5-runner-game-prompt/">HTML5 Runner Game Prompt</a></li><li><a href="/prompt/dress-up-game-prompt/">Dress-Up Game Prompt</a></li><li><a href="/tool/stopwatch-timer/">Stopwatch Timer</a></li></ul>
+</section>
 <section class="block"><h2>Frequently asked questions</h2><h3>How is the car controlled on mobile?</h3><p>Touch left/right or tilt buttons, plus on-screen nitro.</p><h3>Can players unlock cars?</h3><p>Yes, coins from races unlock faster cars.</p></section>
 <section class="block"><h2>Related tools</h2><ul><li><a href="/tool/qr-generator/">QR Code Generator</a></li><li><a href="/tool/unit-converter/">Unit Converter</a></li></ul><h2>More Game Prompts</h2><ul><li><a href="/prompt/dress-up-game-prompt/">Dress-Up Fashion Game Master Prompt with Runway and Judges</a></li><li><a href="/prompt/html5-runner-game-prompt/">HTML5 Endless Runner Game Master Prompt (Browser Game)</a></li><li><a href="/prompt/quiz-game-prompt/">Quiz Game Master Prompt with Timer, Lifelines and Levels</a></li></ul></section></article></main>
 <footer class="site">
@@ -140,7 +155,7 @@ Fix anything that fails, then reply.</pre></div>
 </footer>
 <div class="toast" id="toast" role="status"></div>
 
-<script defer src="/assets/app.js?v=21"></script>
+<script defer src="/assets/app.js?v=22"></script>
 <script defer src="/assets/prompts.js?v=2"></script>
 </body>
 </html>
