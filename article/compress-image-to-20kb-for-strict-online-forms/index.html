@@ -21,7 +21,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <style>html{background:#f6f8fa}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10202e}header.site{background:#fff;border-bottom:1px solid #e2e9ee}.hero{background:linear-gradient(125deg,#4c1d95,#2563eb 62%,#0e9f8a);color:#fff;border-radius:18px}</style>
 <link rel="stylesheet" href="/assets/style.css?v=17">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Compress Image to 20KB Without Losing Quality", "description": "Some exam and job portals allow only 20KB for a photo. Here is how to hit that strict limit and still keep your face clear.", "url": "https://toolsphere.site/article/compress-image-to-20kb-for-strict-online-forms/", "author": {"@type": "Organization", "name": "ToolSphere"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Compress Image to 20KB Without Losing Quality", "description": "Some exam and job portals allow only 20KB for a photo. Here is how to hit that strict limit and still keep your face clear.", "url": "https://toolsphere.site/article/compress-image-to-20kb-for-strict-online-forms/", "author": {"@type": "Organization", "name": "ToolSphere"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can a 20KB photo still look clear?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at passport size. A tightly cropped, plain-background photo resized to the required pixels first usually stays recognisable and clean at 19KB, even if it softens when zoomed far in."}}, {"@type": "Question", "name": "What if the portal also demands exact dimensions?", "acceptedAnswer": {"@type": "Answer", "text": "Set the dimensions first, then compress to kilobytes. Meeting one rule while breaking the other is the most common reason a correctly sized file is still rejected."}}, {"@type": "Question", "name": "Should I use PNG for better quality at 20KB?", "acceptedAnswer": {"@type": "Answer", "text": "No. For a photograph, PNG is far larger than JPG at similar appearance, so reaching 20KB usually forces a much smaller, blurrier image. Use JPG unless the form demands otherwise."}}]}]}</script>
 <meta property="og:image" content="https://toolsphere.site/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -69,6 +69,15 @@
 <p>If quality reduction alone cannot reach 20KB, reducing pixel dimensions slightly is the next lever, provided the form does not demand exact dimensions. A modest reduction, for example from 413×531 to about 300×386 pixels, frees a lot of space while keeping the same shape. Avoid shrinking to tiny dimensions and hoping the portal stretches it back; that produces the blurriest result of all. Also save as JPG, not PNG. PNG is excellent for graphics, but for a photograph it is usually far larger than a JPEG of similar appearance.</p>
 <h2>Signature files are a separate case</h2>
 <p>Many of the same portals ask for a signature under 10KB or 20KB at dimensions such as 140×60 pixels. A signature is mostly white space, so it compresses easily if the strokes are bold and the background is truly white. Prepare it with the <a href="/tool/signature-resize">Signature Resizer</a> and read our <a href="/article/how-to-resize-a-signature-for-online-forms">signature size guide</a> before uploading. Keeping photo and signature preparation separate avoids mixing up their very different rules.</p>
+<h2>Worked example: a 2.4MB phone photo down to 19KB</h2>
+<p>Suppose an exam portal asks for a JPG between 10KB and 20KB, sized 200×230 pixels. Your original phone photo is 2.4MB and 3000×4000 pixels, taken against a cream wall. First crop it to head and shoulders in the <a href="/tool/image-cropper/">Image Cropper</a>, keeping a little space above the head. Next set exactly 200×230 pixels in the <a href="/tool/image-resizer/">Image Resizer</a>; this single step removes most of the file weight before compression even starts. Finally open the <a href="/tool/resize-to-kb/">exact-KB compressor</a>, choose a 19KB target, and download. The result should sit just under the limit, with eyes and hairline still distinct at the small size the portal displays. If the face looks blotchy, retake against a plainer wall rather than compressing harder.</p>
+<h2>More mistakes that waste your 20KB</h2>
+<ul>
+<li><b>Compressing before resizing.</b> Squeezing a 3000-pixel photo to 20KB destroys detail that resizing first would have preserved.</li>
+<li><b>Aiming for the minimum.</b> A 10KB file when 20KB is allowed throws away half your quality budget for nothing.</li>
+<li><b>Busy clothing and jewellery.</b> Stripes, checks and shiny earrings spend bytes; a plain top gives those bytes to your face.</li>
+<li><b>Re-saving the same JPG repeatedly.</b> Each save adds damage. Always restart from the untouched original, as our <a href="/article/photo-resize-for-online-applications-pakistan-india/">photo resize guide</a> also stresses.</li>
+</ul>
 <h2>A short checklist before you submit</h2>
 <ul>
 <li>Format is JPG or JPEG, as the form requires.</li>
@@ -77,7 +86,14 @@
 <li>Face is clear, recent and not covered by shadows, caps or filters.</li>
 <li>You kept the untouched original for the next application.</li>
 </ul>
-<p>Twenty kilobytes is strict, but it is not a lottery. A clean crop, a plain background, correct dimensions and one careful compression pass will pass most portals. For the more common 50KB limit, our <a href="/article/compress-image-to-50kb-for-nadra-and-online-forms">50KB photo guide</a> covers the same method with more breathing room.</p></div></article></main>
+<p>Twenty kilobytes is strict, but it is not a lottery. A clean crop, a plain background, correct dimensions and one careful compression pass will pass most portals. For the more common 50KB limit, our <a href="/article/compress-image-to-50kb-for-nadra-and-online-forms">50KB photo guide</a> covers the same method with more breathing room.</p><h2>Frequently asked questions</h2>
+<h3>Can a 20KB photo still look clear?</h3>
+<p>Yes, at passport size. A tightly cropped, plain-background photo resized to the required pixels first usually stays recognisable and clean at 19KB, even if it softens when zoomed far in.</p>
+<h3>What if the portal also demands exact dimensions?</h3>
+<p>Set the dimensions first, then compress to kilobytes. Meeting one rule while breaking the other is the most common reason a correctly sized file is still rejected.</p>
+<h3>Should I use PNG for better quality at 20KB?</h3>
+<p>No. For a photograph, PNG is far larger than JPG at similar appearance, so reaching 20KB usually forces a much smaller, blurrier image. Use JPG unless the form demands otherwise.</p>
+</div></article></main>
 <footer class="site">
   <div class="wrap foot-grid">
     <div>
