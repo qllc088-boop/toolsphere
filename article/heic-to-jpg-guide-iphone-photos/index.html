@@ -70,10 +70,10 @@
 <h2>Documents photographed on iPhone</h2>
 <p>The same issue appears with photographed documents. If an office wants a PDF, skip image conversion entirely and build the PDF directly with <a href="/tool/photo-to-pdf">Photo to PDF</a> from the clearest images you have. If they want JPG pages, convert each page, check readability at full zoom, and name files in order. Certificates and identity documents deserve the privacy habit of local, in-browser tools rather than unknown converter websites that upload your files to a server.</p>
 <h2>File size surprises</h2>
-<p>A converted JPG is usually larger than the HEIC original, sometimes double. That is normal and not a sign of better quality; JPG is simply less efficient. If the JPG is too large for email or a portal, the <a href="/tool/image-compressor">Image Compressor</a> reduces it with a quality slider, and the exact-KB tool targets a precise limit. Do not convert to PNG hoping for smaller files; for photographs PNG is far larger still.</p>
-<h2>Worked example: one iPhone photo for a job portal</h2>
+<p>A converted JPG is usually larger than the HEIC original, sometimes double. That is normal and not a sign of better quality; JPG is less efficient. If the JPG is too large for email or a portal, the <a href="/tool/image-compressor">Image Compressor</a> reduces it with a quality slider, and the exact-KB tool targets a precise limit. Do not convert to PNG hoping for smaller files; for photographs PNG is far larger still.</p>
+<h2>How it plays out in practice: one iPhone photo for a job portal</h2>
 <p>Say a portal wants a JPG photo under 100KB, and your iPhone saved the picture as a 1.6MB HEIC file. Open the <a href="/tool/image-converter/">Image Converter</a>, add the HEIC photo, and export JPG at high quality. The JPG may grow to about 2.8MB, which is normal. Crop it to head and shoulders in the <a href="/tool/image-cropper/">Image Cropper</a>, set any required pixel dimensions, and only then run the <a href="/tool/resize-to-kb/">exact-KB compressor</a> with a 95KB target. Upload that final JPG and keep the HEIC original in your library. Doing the kilobyte step last means the photo is compressed once, at the size the portal will actually display, instead of being squeezed at every stage.</p>
-<h2>Common mistakes with HEIC files</h2>
+<h2>Errors I see again and again with HEIC files</h2>
 <ul>
 <li><b>Renaming .heic to .jpg.</b> Changing the name does not change the format; the portal will still fail to open it.</li>
 <li><b>Converting at low quality, then editing.</b> A weak first conversion cannot be repaired by later resizing or cropping.</li>
@@ -146,6 +146,6 @@
 </footer>
 <div class="toast" id="toast" role="status"></div>
 
-<script defer src="/assets/app.js?v=22"></script>
+<script defer src="/assets/app.js?v=24"></script>
 </body>
 </html>
