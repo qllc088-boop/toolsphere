@@ -87,4 +87,4 @@
 </footer><script>document.getElementById("yr").textContent=new Date().getFullYear();function fmt(n){return 'AED '+n.toLocaleString('en-AE',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function calc(){var b=+document.getElementById('basic').value||0,h=b/30/8,a=+document.getElementById('h1').value||0,n=+document.getElementById('h2').value||0,r=+document.getElementById('rd').value||0,total=h*1.25*a+h*1.5*n+(b/30*1.5)*r;document.getElementById('res').innerHTML='<p><b>Hourly basic wage:</b> '+fmt(h)+'</p><p>Normal overtime rate: '+fmt(h*1.25)+' per hour &middot; Night rate: '+fmt(h*1.5)+' per hour</p><p><b>Total overtime pay:</b> '+fmt(total)+'</p>'}
 document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',calc)});calc();</script>
-<script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script><script defer src="/assets/app.js?v=35"></script></body></html>
+<script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script><script defer src="/assets/app.js?v=36"></script></body></html>
