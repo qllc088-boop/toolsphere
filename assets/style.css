@@ -225,3 +225,10 @@ nav.main a.nav-prompts.current,nav.main a.current{color:var(--accent)!important;
 #cookieBar{left:12px!important;right:auto;transform:none!important;max-width:min(430px,calc(100vw - 24px))!important;z-index:65}
 @media(max-width:640px){#cookieBar{left:12px!important;right:12px;max-width:none!important}}
 #haniBtn{z-index:70}
+
+/* extra fixes 23 Dec */
+#qrOut,#qrOut img,#qrOut canvas,#qrOut table{max-width:100%!important;height:auto}
+#qrOut{overflow:visible}
+.tool-head h1,.hero h1,.sec-head h2{overflow-wrap:break-word;padding-left:2px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.cat-img{object-fit:contain;background:var(--surface)}
