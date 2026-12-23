@@ -705,7 +705,7 @@ var ARTICLE_BODIES={"photo-size-for-online-forms-pakistan-portal-limits":{body:`
 <h2>Planning a monthly remittance budget</h2>
 <p>If you send a fixed rupee amount home each month, work backwards. Divide the target rupees by the customer rate to estimate the dirhams needed, then add the fee. For example, to deliver about 114,000 PKR at an example rate of 76, you need roughly 1,500 AED before fees. Because the rate moves, keep a small buffer in your UAE budget instead of planning to the last dirham. Workers who also want to check end-of-service money can read our <a href="/article/uae-gratuity-calculation-guide/">UAE gratuity calculation guide</a>, and anyone pricing goods in the UAE can use the <a href="/article/uae-vat-5-percent-calculation-guide/">UAE VAT 5 percent guide</a>. The habit is the same in every case: know the formula, use the real figure, and compare final amounts.</p>
 
-<h3>How do I convert AED to PKR?</h3>
+<h2>Questions people ask</h2><h3>How do I convert AED to PKR?</h3>
 <p>Multiply the amount in dirhams by the exchange rate quoted as rupees per dirham. For example, at an example rate of 76 rupees per dirham (a round example figure, not a live or dated rate), 1,000 AED equals 76,000 PKR before any transfer fee. Always use the rate your bank or exchange house will actually apply, not only a headline rate.</p>
 <h3>Why does my family receive less than the Google rate suggests?</h3>
 <p>The rate shown in search results is usually close to the mid-market rate, which is a reference between banks. Exchange houses and banks apply their own customer rate, and a transfer fee may also be deducted, so the received amount is normally a little lower.</p>
