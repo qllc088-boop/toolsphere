@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0e7c86">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <style>html{background:#f6f8fa}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10202e}header.site{background:#fff;border-bottom:1px solid #e2e9ee}.hero{background:linear-gradient(125deg,#4c1d95,#2563eb 62%,#0e9f8a);color:#fff;border-radius:18px}</style>
-<link rel="stylesheet" href="/assets/style.css?v=17">
+<link rel="stylesheet" href="/assets/style.css?v=30">
 
 <meta property="og:image" content="https://toolsphere.site/assets/img/prompts/document-toolkit-app-prompt.jpg">
 <meta property="og:image:width" content="1200">
@@ -54,7 +54,7 @@
 <main id="app" class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/prompts/" class="nav-prompts">Prompts</a> › <a href="/prompts/?cat=app">App Prompts</a></nav>
 <article class="prompt-page"><h1>Document Toolkit App Prompt for Android</h1>
 <p class="sub">Free Android app prompt: an offline document toolkit with PDF scanner, photo-to-PDF, exact-KB compression and passport photo maker.</p>
-<figure class="prompt-art"><img src="/assets/img/prompts/document-toolkit-app-prompt.jpg" alt="Document Toolkit Android App Master Prompt (Offline, Free)" width="960" height="640" loading="eager" fetchpriority="high"><figcaption>Original ToolSphere image showing what this prompt helps you create.</figcaption></figure>
+<figure class="prompt-art"><img src="/assets/img/prompts/document-toolkit-app-prompt.jpg" alt="Document Toolkit App Prompt for Android" width="960" height="640" loading="eager" fetchpriority="high"><figcaption>Original ToolSphere image showing what this prompt helps you create.</figcaption></figure>
 <section class="block"><h2>Why this prompt helps</h2><p>Document apps are everyday utilities: scan a paper, shrink a photo to an exact KB size for a form, make a passport photo. This prompt plans an offline Android toolkit, no account, no uploads, the kind of app people keep on their phone for years.</p>
 <h2>Steps to use it</h2><ol><li>List the tools: scanner, photo-to-PDF, compress to KB, passport photo.</li><li>Everything must work offline; documents are private.</li><li>Design big buttons and simple English for all ages.</li><li>Plan a preview screen before saving any scan.</li></ol>
 <h2>Tips from using it myself</h2><ul><li>Exact-KB compression is the feature form-fillers search for.</li><li>Keep the app small; large apps get uninstalled.</li><li>Test on a low-end phone, not only a flagship.</li></ul></section>
@@ -91,7 +91,7 @@ Fix anything that fails, then reply.</pre></div>
 <p class="note">Replace the parts in [BRACKETS] with your own details before sending. This master prompt was written by ToolSphere and is free to use for your own projects.</p></section>
 <section class="block"><h2>Step by step: planning an offline document app people keep</h2><ol><li>List the jobs, not the features. People open a document app with a task from real life: scan this certificate, shrink this photo to 50 KB for a form, make a passport photo, merge these pages into one PDF. Every tool in the app should map to one such sentence, or it is decoration.</li><li>Make offline the headline promise and design for it. Documents are private and form-filling often happens on weak connections, so scanning, compressing and converting must work with no account and no upload. Say so on the first screen; privacy is the feature that earns trust. The browser versions of these jobs, <a href="/tool/photo-to-pdf/">Photo to PDF</a> and <a href="/tool/resize-to-kb/">Resize Image to KB</a>, show exactly which tools users search for.</li><li>Design for the least technical user in the family: big buttons, plain English labels, one action per screen, and a preview before anything is saved. If your parent cannot scan a document without help, the interface, not the user, needs fixing.</li><li>Build exact-KB compression as a first-class tool with presets: 20 KB, 50 KB, 100 KB, plus a custom target. Form portals reject files one kilobyte over the limit, so the app must hit the number reliably while keeping the photo recognisable. The <a href="/article/compress-image-to-50kb-for-nadra-and-online-forms/">50 KB compression guide</a> explains the sizes real forms demand.</li><li>Test on a low-end phone with a nearly full storage card. A toolkit that only runs smoothly on a flagship will be uninstalled by exactly the users who need it most, and app size itself is a feature, small apps survive on crowded phones.</li></ol><h2>Filled example: a five-tool offline toolkit</h2><p>Inputs filled in: app name &lsquo;DocPocket&rsquo;, platform Android with Flutter, ads &lsquo;AdMob test ads first&rsquo;, language English. The prompt returns a plan with five tools on the home screen: Scan to PDF, Photo to PDF, Compress to KB, Passport Photo and Merge PDF. Each tool follows the same pattern, pick or capture, preview, adjust, save, so learning one tool teaches all five. The passport tool includes common size presets and a plain-background check, and the scanner auto-detects page edges but always shows the crop for approval before saving, because a cut-off stamp or signature ruins an official document.</p><p>The example also plans the unglamorous parts that decide whether the app survives: saved files go to a clearly named folder the user can find in their gallery, recent documents are listed on the home screen, and no tool ever asks for an account. Ads appear only after a file is saved, never covering the save button, a single accidental tap at that moment teaches users to delete the app. That restraint, plus a small install size, is what turns a utility into the app people recommend to relatives filling forms.</p><h2>Avoid these slips</h2><ul><li>Requiring sign-up before the first scan. A user with a form deadline will install a competitor instead of creating an account for a utility.</li><li>Uploading documents to a server for processing. It breaks the privacy promise, fails offline, and creates a data-protection burden you do not need.</li><li>Copying a desktop PDF editor interface onto a phone. Tiny icons and nested menus defeat the exact users, students, parents, shopkeepers, who need document tools most.</li><li>Placing ads over action buttons or between preview and save. Short-term clicks cost long-term retention, and store reviews will say so.</li></ul></section>
 <section class="block"><h2>Common questions</h2><h3>Why offline for a document app?</h3><p>Documents are private and users often have weak internet; offline is faster and safer.</p><h3>Which feature do users search for most?</h3><p>Compressing a photo to an exact KB size for government and job forms.</p><h3>Which document tools should version one include?</h3><p>Scanner, photo-to-PDF, compress-to-KB, passport photo and merge PDF cover the great majority of everyday form and office tasks. Add split, rotate and signature tools in later updates once the core five are rock solid.</p><h3>How big should a document toolkit app be?</h3><p>As small as you can make it, ideally under 30 MB. Users on budget phones delete large apps first, and a toolkit&rsquo;s value is being present on the day a form deadline arrives.</p><h3>Can a document app earn money without annoying users?</h3><p>Yes, with restrained ads shown after a task completes, plus an optional remove-ads purchase. Never gate the save button or watermark a user&rsquo;s own documents; that destroys the trust the category runs on.</p></section>
-<section class="block"><h2>Other tools nearby</h2><ul><li><a href="/tool/photo-to-pdf/">Photo to PDF Tool</a></li><li><a href="/article/compress-image-to-50kb-for-nadra-and-online-forms/">Compress Image to 50KB Guide</a></li></ul><h2>More App Prompts</h2><ul><li><a href="/prompt/expense-tracker-app-prompt/">Expense Tracker App Prompt for Daily Spending</a></li><li><a href="/prompt/utility-app-prompt/">All-in-One Utility App Prompt (Calculator, QR, Converter)</a></li></ul></section></article></main>
+<section class="block"><h2>Other tools nearby</h2><ul><li><a href="/tool/photo-to-pdf/">Photo to PDF Tool</a></li><li><a href="/article/compress-image-to-50kb-for-nadra-and-online-forms/">Compress Image to 50KB Guide</a></li></ul><h2>More App Prompts</h2><ul><li><a href="/prompt/expense-tracker-app-prompt/">Expense Tracker App Prompt for Daily Spending</a></li><li><a href="/prompt/utility-app-prompt/">Utility App Prompt: Calculator, QR and Converter</a></li></ul></section></article></main>
 <footer class="site">
   <div class="wrap foot-grid">
     <div>
@@ -119,6 +119,8 @@ Fix anything that fails, then reply.</pre></div>
     </div>
     <div>
       <h4>Guides</h4>
+      <a href="/tools/">All 73 Tools</a>
+      <a href="/prompts/">AI Prompts</a>
       <a href="/document-toolkit/">Document Toolkit</a>
       <a href="/calculators/">All Calculators</a>
       <a href="/articles/">Articles &amp; Guides</a>
@@ -134,7 +136,7 @@ Fix anything that fails, then reply.</pre></div>
       <a href="/terms/">Terms &amp; Conditions</a>
       <a href="/disclaimer/">Disclaimer</a>
       <a href="/contact/">Contact</a>
-      <a href="mailto:info@toolsphere.site">info@toolsphere.site</a>
+      <a href="mailto:mujahidbusinesssolutions@gmail.com">mujahidbusinesssolutions@gmail.com</a>
       <a href="tel:+12724389542">+1 (272) 438-9542</a>
       <a href="https://wa.me/12724389542" target="_blank" rel="noopener">WhatsApp</a>
     </div>
@@ -143,7 +145,7 @@ Fix anything that fails, then reply.</pre></div>
 </footer>
 <div class="toast" id="toast" role="status"></div>
 
-<script defer src="/assets/app.js?v=26"></script>
+<script defer src="/assets/app.js?v=29"></script>
 <script defer src="/assets/prompts.js?v=2"></script>
 </body>
 </html>

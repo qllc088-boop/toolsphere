@@ -202,3 +202,15 @@ nav.main a.nav-prompts.current,nav.main a.current{color:var(--accent) !important
 #cookieBar{max-width:430px !important;left:12px !important;transform:none !important}
 #cookieBar .ck-btns{display:flex;gap:8px;flex-wrap:wrap}
 @media(max-width:640px){#cookieBar{right:12px;width:auto !important}}
+
+/* re-audit fixes 23 Dec */
+.hero{color:var(--ink)}
+.hero h1{color:var(--navy)}
+.hero p.sub,.hero .sub{color:var(--muted)}
+.hero .kicker{color:var(--accent)}
+.hero-points{color:var(--muted)}
+.hero-points b{color:var(--accent)}
+#qrOut{max-width:100%;overflow:hidden}
+#qrOut img,#qrOut canvas{max-width:min(320px,100%);height:auto}
+.clock-face{font-size:clamp(2rem,7vw,3rem);padding:8px 0}
+@media(max-width:640px){#haniBtn{bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;right:12px!important;max-width:calc(100vw - 24px)}}

@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0e7c86">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <style>html{background:#f6f8fa}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10202e}header.site{background:#fff;border-bottom:1px solid #e2e9ee}.hero{background:linear-gradient(125deg,#4c1d95,#2563eb 62%,#0e9f8a);color:#fff;border-radius:18px}</style>
-<link rel="stylesheet" href="/assets/style.css?v=17">
+<link rel="stylesheet" href="/assets/style.css?v=30">
 
 <meta property="og:image" content="https://toolsphere.site/assets/img/prompts/puzzle-game-prompt.jpg">
 <meta property="og:image:width" content="1200">
@@ -54,7 +54,7 @@
 <main id="app" class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/prompts/" class="nav-prompts">Prompts</a> › <a href="/prompts/?cat=game">Game Prompts</a></nav>
 <article class="prompt-page"><h1>HTML5 Match Puzzle Game Prompt</h1>
 <p class="sub">Free puzzle game master prompt: build a colourful HTML5 match-3 puzzle game with levels, combos, boosters and score in one file.</p>
-<figure class="prompt-art"><img src="/assets/img/prompts/puzzle-game-prompt.jpg" alt="Puzzle Game Prompt, HTML5 Match Puzzle Copy Paste" width="960" height="640" loading="eager" fetchpriority="high"><figcaption>Original ToolSphere image showing what this master prompt helps you create.</figcaption></figure>
+<figure class="prompt-art"><img src="/assets/img/prompts/puzzle-game-prompt.jpg" alt="HTML5 Match Puzzle Game Prompt" width="960" height="640" loading="eager" fetchpriority="high"><figcaption>Original ToolSphere image showing what this master prompt helps you create.</figcaption></figure>
 <section class="block"><h2>Why this prompt helps</h2><p>This master prompt builds a match-3 puzzle game in one HTML file: swap gems, clear lines, chain combos, and progress through levels with targets and boosters.</p>
 <h2>Steps to use it</h2><ol><li>Copy the prompt below and paste it into your AI chat tool.</li><li>Pick a theme: gems, fruits, candies, jewels.</li><li>Build phase by phase and test on your phone.</li><li>Publish to game portals with the title pack.</li></ol>
 <h2>Tips from using it myself</h2><ul><li>First level must be winnable in under a minute.</li><li>Combo animations are the fun; make them juicy.</li><li>Hint after 5 idle seconds keeps players moving.</li></ul></section>
@@ -87,9 +87,9 @@ PHASE 4, PUBLISH: Mobile touch check, full-screen button, title and description 
 - Is level 1 winnable in a minute?
 Fix anything that fails, then reply.</pre></div>
 <p class="note">Replace the parts in [BRACKETS] with your own details before sending. This master prompt was written by ToolSphere and is free to use for your own projects.</p></section>
-<section class="block worked-example-block"><h2>Designing levels that stay fair as they get harder</h2><h3>How to use it, step by step</h3><ol><li>Describe tiles by shape as well as colour, so fruits stay distinguishable for colour-blind players on small screens.</li><li>Set level count and board size, then ask for the level plan first: target, move limit, new special tile every five levels.</li><li>Play level one without hints; it should finish in about a minute, and the board must never have no possible move.</li><li>Raise difficulty with tighter move limits and blockers, not rarer matches, so hard levels still feel fair.</li></ol><h3>A real example, filled in</h3><p><strong>Example input:</strong> fruit theme, 30 levels, 8×8 board, special tiles for four- and five-fruit matches. <strong>Good output:</strong> level 1 asks 800 points in 20 moves with four fruit types, level 10 adds crates broken by nearby matches, and level 25 makes saving a five-match bomb matter. A dead board shuffles with a clear message instead of freezing. Next, try reflex timing in our <a href="/prompt/html5-runner-game-prompt/">HTML5 runner game prompt</a>, timers in the <a href="/prompt/quiz-game-prompt/">quiz game prompt</a>, or steering in the <a href="/prompt/racing-game-prompt/">racing game prompt</a>.</p><h3>Where people go wrong</h3><ul><li>Overly detailed glossy tiles that blur together at phone size, so strawberry, tomato and apple look identical.</li><li>Combo animations that lock the board for seconds; excitement turns into waiting and players close the tab.</li><li>Copying another game’s targets without playtesting your scoring, making level three harder than level twenty.</li></ul></section>
+<section class="block worked-example-block"><h2>Designing levels that stay fair as they get harder</h2><h3>How to use it, step by step</h3><ol><li>Describe tiles by shape as well as colour, so fruits stay distinguishable for colour-blind players on small screens.</li><li>Set level count and board size, then ask for the level plan first: target, move limit, new special tile every five levels.</li><li>Play level one without hints; it should finish in about a minute, and the board must never have no possible move.</li><li>Raise difficulty with tighter move limits and blockers, not rarer matches, so hard levels still feel fair.</li></ol><h3>A real example, filled in</h3><p><strong>Example input:</strong> fruit theme, 30 levels, 8×8 board, special tiles for four- and five-fruit matches. <strong>Good output:</strong> level 1 asks 800 points in 20 moves with four fruit types, level 10 adds crates broken by nearby matches, and level 25 makes saving a five-match bomb matter. A dead board shuffles with a clear message instead of freezing. Next, try reflex timing in our <a href="/prompt/html5-runner-game-prompt/">HTML5 Endless Runner Game Prompt</a>, timers in the <a href="/prompt/quiz-game-prompt/">Quiz Game Prompt with Timer and Lifelines</a>, or steering in the <a href="/prompt/racing-game-prompt/">HTML5 Car Racing Game Prompt</a>.</p><h3>Where people go wrong</h3><ul><li>Overly detailed glossy tiles that blur together at phone size, so strawberry, tomato and apple look identical.</li><li>Combo animations that lock the board for seconds; excitement turns into waiting and players close the tab.</li><li>Copying another game’s targets without playtesting your scoring, making level three harder than level twenty.</li></ul></section>
 <section class="block"><h2>Questions people ask</h2><h3>How many levels should launch have?</h3><p>30 levels with rising targets is a strong start.</p><h3>Does it work on mobile browsers?</h3><p>Yes, touch swap and responsive board are built in.</p><h3>How many tile types suit an 8×8 board?</h3><p>Five or six. Four is too easy; seven creates frequent dead boards with no useful matches.</p><h3>When should a hint appear?</h3><p>After about eight seconds without a move, gently pulsing one possible swap rather than solving instantly.</p><h3>Do puzzle games need sound?</h3><p>Short match pops and a combo chime help a lot, but always include a mute button for quiet places.</p></section>
-<section class="block"><h2>Other tools nearby</h2><ul><li><a href="/tool/qr-generator/">QR Code Generator</a></li><li><a href="/tool/word-counter/">Word Counter</a></li></ul><h2>More Game Prompts</h2><ul><li><a href="/prompt/dress-up-game-prompt/">Dress-Up Fashion Game Master Prompt with Runway and Judges</a></li><li><a href="/prompt/html5-runner-game-prompt/">HTML5 Endless Runner Game Master Prompt (Browser Game)</a></li><li><a href="/prompt/quiz-game-prompt/">Quiz Game Master Prompt with Timer, Lifelines and Levels</a></li></ul></section></article></main>
+<section class="block"><h2>Other tools nearby</h2><ul><li><a href="/tool/qr-generator/">QR Code Generator</a></li><li><a href="/tool/word-counter/">Word Counter</a></li></ul><h2>More Game Prompts</h2><ul><li><a href="/prompt/dress-up-game-prompt/">Dress-Up Fashion Game Prompt with Runway Judges</a></li><li><a href="/prompt/html5-runner-game-prompt/">HTML5 Endless Runner Game Prompt</a></li><li><a href="/prompt/quiz-game-prompt/">Quiz Game Prompt with Timer and Lifelines</a></li></ul></section></article></main>
 <footer class="site">
   <div class="wrap foot-grid">
     <div>
@@ -117,6 +117,8 @@ Fix anything that fails, then reply.</pre></div>
     </div>
     <div>
       <h4>Guides</h4>
+      <a href="/tools/">All 73 Tools</a>
+      <a href="/prompts/">AI Prompts</a>
       <a href="/document-toolkit/">Document Toolkit</a>
       <a href="/calculators/">All Calculators</a>
       <a href="/articles/">Articles &amp; Guides</a>
@@ -132,7 +134,7 @@ Fix anything that fails, then reply.</pre></div>
       <a href="/terms/">Terms &amp; Conditions</a>
       <a href="/disclaimer/">Disclaimer</a>
       <a href="/contact/">Contact</a>
-      <a href="mailto:info@toolsphere.site">info@toolsphere.site</a>
+      <a href="mailto:mujahidbusinesssolutions@gmail.com">mujahidbusinesssolutions@gmail.com</a>
       <a href="tel:+12724389542">+1 (272) 438-9542</a>
       <a href="https://wa.me/12724389542" target="_blank" rel="noopener">WhatsApp</a>
     </div>
@@ -141,7 +143,7 @@ Fix anything that fails, then reply.</pre></div>
 </footer>
 <div class="toast" id="toast" role="status"></div>
 
-<script defer src="/assets/app.js?v=26"></script>
+<script defer src="/assets/app.js?v=29"></script>
 <script defer src="/assets/prompts.js?v=2"></script>
 </body>
 </html>
