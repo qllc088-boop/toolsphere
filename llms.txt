@@ -1,6 +1,6 @@
 # ToolSphere
 
-> ToolSphere (https://toolsphere.site) offers 73 free browser-based online tools, 17 calculators, 38 AI prompts and original guides. No sign-up, no watermark; files stay in the visitor's browser.
+> ToolSphere (https://toolsphere.site) offers 76 free browser-based online tools, 20 calculators, 38 AI prompts and original guides. No sign-up, no watermark; files stay in the visitor's browser.
 
 ## Main sections
 - [Free Online Tools](https://toolsphere.site/): passport photo maker, photo to PDF, image compressor, QR generator and more.
@@ -18,6 +18,10 @@
 - [UAE Leave Salary Calculator](https://toolsphere.site/tool/uae-leave-salary/)
 - [UAE Overtime Calculator](https://toolsphere.site/tool/uae-overtime/)
 - [PDF to Word Converter](https://toolsphere.site/tool/pdf-to-word/)
+- [UAE Final Settlement Calculator](https://toolsphere.site/tool/uae-final-settlement/)
+- [Marla to Square Feet Calculator](https://toolsphere.site/tool/marla-kanal-converter/)
+- [CGPA Calculator](https://toolsphere.site/tool/cgpa-calculator/)
+- [Photo Size for Online Forms in Pakistan](https://toolsphere.site/article/photo-size-for-online-forms-pakistan-portal-limits/)
 
 ## About
 - [About ToolSphere](https://toolsphere.site/about/)
