@@ -103,4 +103,4 @@ var w=+document.getElementById('wid').value||0,d=+document.getElementById('dep')
 var plot=(w>0&&d>0)?'<p><b>Plot '+n(w)+' x '+n(d)+' ft:</b> '+n(w*d)+' sq ft = '+n(w*d/std)+' marla on the '+std+' standard, and '+n(w*d/225)+' marla (225) / '+n(w*d/272.25)+' marla (272.25).</p>':'';
 document.getElementById('res').innerHTML='<p><b>Square feet:</b> '+n(sqft)+'</p><p><b>Marla ('+std+' standard):</b> '+n(marla)+'</p><p><b>Kanal:</b> '+n(marla/20)+'</p><p><b>Square yards (gaz):</b> '+n(sqft/9)+'</p><p><b>Square metres:</b> '+n(sqft*0.092903)+'</p><p><b>Acre:</b> '+n(sqft/43560,4)+'</p><p>For comparison, the same area is '+n(sqft/225)+' marla on the 225 standard and '+n(sqft/272.25)+' marla on the 272.25 revenue standard.</p>'+plot}
 document.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc)});calc();</script>
-<script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script><script defer src="/assets/app.js?v=36"></script></body></html>
+<script defer src="/assets/app.js?v=37"></script></body></html>
