@@ -229,7 +229,7 @@ nav.main a.nav-prompts.current,nav.main a.current{color:var(--accent)!important;
 /* extra fixes 23 Dec */
 #qrOut,#qrOut img,#qrOut canvas,#qrOut table{max-width:100%!important;height:auto}
 #qrOut{overflow:visible}
-.tool-head h1,.hero h1,.sec-head h2{overflow-wrap:break-word;padding-left:2px}
+.tool-head h1,.hero h1{overflow-wrap:break-word;padding-left:2px}.sec-head h2{overflow-wrap:break-word;padding-left:15px}
 .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 .cat-img{object-fit:contain;background:var(--surface)}
 
