@@ -87,4 +87,4 @@
 </footer><script>document.getElementById("yr").textContent=new Date().getFullYear();function fmt(n){return 'AED '+n.toLocaleString('en-AE',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function calc(){var b=+document.getElementById('basic').value||0,t=+document.getElementById('total').value||0,d=+document.getElementById('days').value||0;document.getElementById('res').innerHTML='<p><b>Leave taken, paid on total salary:</b> '+fmt(t/30*d)+'</p><p><b>Unused leave encashment, on basic salary:</b> '+fmt(b/30*d)+'</p><p>Daily basic wage: '+fmt(b/30)+' &middot; Daily total wage: '+fmt(t/30)+'</p>'}
 document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',calc)});calc();</script>
-<script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script><script defer src="/assets/app.js?v=34"></script></body></html>
+<script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script><script defer src="/assets/app.js?v=35"></script></body></html>
