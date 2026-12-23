@@ -1,10 +1,10 @@
 # ToolSphere
 
-> ToolSphere (https://toolsphere.site) offers 69 free browser-based online tools, 14 calculators, 38 copy-paste AI master prompts and original guides. No sign-up, no watermark; files stay in the visitor's browser.
+> ToolSphere (https://toolsphere.site) offers 73 free browser-based online tools, 17 calculators, 38 AI prompts and original guides. No sign-up, no watermark; files stay in the visitor's browser.
 
 ## Main sections
 - [Free Online Tools](https://toolsphere.site/): passport photo maker, photo to PDF, image compressor, QR generator and more.
-- [AI Master Prompts](https://toolsphere.site/prompts/): 38 free copy-paste prompts for image, video, website, app, game and business.
+- [AI Prompts](https://toolsphere.site/prompts/): 38 free prompts for image, video, website, app, game and business.
 - [Calculators](https://toolsphere.site/calculators/): EMI, UAE gratuity, VAT, BMI, age, percentage and unit converters.
 - [Guides and Articles](https://toolsphere.site/articles/): original step-by-step guides for documents, photos and forms.
 
@@ -14,6 +14,10 @@
 - [Compress Image to KB](https://toolsphere.site/tool/resize-to-kb/)
 - [QR Code Generator](https://toolsphere.site/tool/qr-generator/)
 - [WhatsApp Link Generator](https://toolsphere.site/tool/whatsapp-link/)
+- [Pakistan Salary Tax Calculator](https://toolsphere.site/tool/pakistan-salary-tax/)
+- [UAE Leave Salary Calculator](https://toolsphere.site/tool/uae-leave-salary/)
+- [UAE Overtime Calculator](https://toolsphere.site/tool/uae-overtime/)
+- [PDF to Word Converter](https://toolsphere.site/tool/pdf-to-word/)
 
 ## About
 - [About ToolSphere](https://toolsphere.site/about/)
