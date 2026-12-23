@@ -269,3 +269,6 @@ footer.site{padding-bottom:104px}
 .searchbox input::placeholder{text-overflow:ellipsis}
 .intro,.intro .sub,.article-head .lead{max-width:100%;overflow-wrap:break-word}
 @media(max-width:640px){body{padding-bottom:112px}footer.site{padding-bottom:112px}#haniBtn{max-width:calc(100vw - 24px)}}
+
+/* build unify 23 Dec: narrow mobile safeguards */
+html,body{max-width:100%;overflow-x:clip}img,svg,video,table{max-width:100%}.field{min-width:0}.field input,.field select,.field textarea{max-width:100%;box-sizing:border-box}#cookieBar{max-width:min(430px,calc(100vw - 24px));box-sizing:border-box}
