@@ -4,7 +4,7 @@
 <meta property="og:image" content="https://toolsphere.site/assets/og-image.png">
 <meta name="twitter:image" content="https://toolsphere.site/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0e7c86"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="stylesheet" href="/assets/style.css?v=32"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/style.css?v=33"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "CGPA Calculator", "description": "Convert CGPA to percentage with the HEC grade band and lowest-percentage rule, compare the CGPA x 25 estimate, and calculate CGPA from semester credit hours.", "url": "https://toolsphere.site/tool/cgpa-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolsphere.site/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://toolsphere.site/calculators/"}, {"@type": "ListItem", "position": 3, "name": "CGPA Calculator", "item": "https://toolsphere.site/tool/cgpa-calculator/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert CGPA to percentage in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Find your CGPA in the HEC band table and take the lowest percentage of that band: 3.50 gives 80 percent and 3.00 gives 71 percent. If your university publishes its own conversion table, that table is final."}}, {"@type": "Question", "name": "Is CGPA multiplied by 25 correct?", "acceptedAnswer": {"@type": "Answer", "text": "It is only a rough estimate. A 3.50 CGPA times 25 gives 87.5 percent, while the HEC band gives 80 percent. Do not write the multiplied figure on an official form unless the form itself asks for that method."}}, {"@type": "Question", "name": "How is CGPA calculated from semester GPAs?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each semester GPA by its credit hours, add those products, and divide by the total credit hours. A plain average of semester GPAs is wrong when credit hours differ."}}, {"@type": "Question", "name": "Does HEC convert my CGPA for me?", "acceptedAnswer": {"@type": "Answer", "text": "No. Since 2008 HEC does not itself issue CGPA to percentage conversion; universities apply their own tables under HEC guidelines, and the transcript table wins."}}]}]</script></head>
 <body><header class="site">
   <div class="header-in">
@@ -18,9 +18,9 @@
       <a href="/calculators/">Calculators</a>
       <a href="/tools/" class="hide-m">All Tools</a>
       <a href="/articles/">Articles</a>
-      <a href="/prompts/" class="nav-prompts">Prompts</a>
       <a href="/about/" class="hide-m">About</a>
       <a href="/contact/" class="hide-m">Contact</a>
+      <a href="/prompts/">Prompts</a>
       <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" title="Dark / light mode">🌙</button>
     </nav>
   </div>
@@ -52,13 +52,13 @@
     </div>
     <div>
       <h4>Featured tools</h4>
-      <a href="/tool/word-counter/">Word Counter</a>
-      <a href="/tool/image-compressor/">Image Compressor</a>
-      <a href="/tool/photo-to-pdf/">Photo to PDF</a>
-      <a href="/tool/qr-generator/">QR Code Generator</a>
-      <a href="/tool/password-generator/">Password Generator</a>
-      <a href="/tool/emi/">EMI Calculator</a>
+      <a href="/tool/resize-to-kb/">Compress Image to Exact KB</a>
+      <a href="/tool/passport-photo/">Passport Photo Maker</a>
+      <a href="/tool/signature-resize/">Signature Resizer</a>
+      <a href="/tool/background-changer/">Photo Background Changer</a>
       <a href="/tool/gratuity/">UAE Gratuity Calculator</a>
+      <a href="/tool/uae-final-settlement/">UAE Final Settlement Calculator</a>
+      <a href="/tool/pakistan-salary-tax/">Pakistan Salary Tax Calculator</a>
     </div>
     <div>
       <h4>Categories</h4>
@@ -97,7 +97,7 @@
   </div>
   <div class="wrap" style="margin-top:26px;color:var(--muted);font-size:.88rem">© <span id="yr"></span> ToolSphere · toolsphere.site, all tools are free to use.</div>
 </footer>
-<script defer src="/assets/hani.js"></script><section><h2>UAE leave salary explained</h2><p>Leave salary in the UAE depends on your basic salary, completed service and unused annual leave days. Many companies pay basic salary only for leave encashment, while others include fixed allowances if the contract says so. Check your labour contract, leave balance and final settlement sheet carefully. If leave was approved but not taken, keep written approval. This calculator gives an estimate for planning and does not replace your company HR or MOHRE guidance.</p></section><script>var BANDS=[[3.67,4.00,'A',85],[3.34,3.66,'A-',80],[3.01,3.33,'B+',75],[2.67,3.00,'B',71],[2.34,2.66,'B-',68],[2.01,2.33,'C+',64],[1.67,2.00,'C',61],[1.31,1.66,'C-',58],[1.30,1.30,'D+',54],[1.00,1.00,'D',50],[0,0.99,'F',0]];
+<script defer src="/assets/hani.js"></script><script>var BANDS=[[3.67,4.00,'A',85],[3.34,3.66,'A-',80],[3.01,3.33,'B+',75],[2.67,3.00,'B',71],[2.34,2.66,'B-',68],[2.01,2.33,'C+',64],[1.67,2.00,'C',61],[1.31,1.66,'C-',58],[1.30,1.30,'D+',54],[1.00,1.00,'D',50],[0,0.99,'F',0]];
 function band(c){for(var i=0;i<BANDS.length;i++){if(c>=BANDS[i][0]&&c<=BANDS[i][1])return BANDS[i]}return null}
 function calc(){var v=function(id){return +document.getElementById(id).value||0};var c=v('cgpa'),p=v('pct');
 var b=band(c);var line=b?'<p><b>HEC grade band:</b> '+b[2]+' ('+b[0].toFixed(2)+' - '+b[1].toFixed(2)+')</p><p><b>HEC percentage (lowest of band):</b> '+(b[2]==='F'?'below 50':b[3]+'%')+'</p>':'<p>Enter a CGPA between 0 and 4.00.</p>';
@@ -106,4 +106,4 @@ var pline=pb?'<p><b>'+p+'% falls in band '+pb[2]+'</b>, which covers CGPA '+pb[0
 var cr=v('c1')+v('c2');var sem=cr>0?'<p><b>CGPA from semesters:</b> '+((v('g1')*v('c1')+v('g2')*v('c2'))/cr).toFixed(2)+' over '+cr+' credit hours.</p>':'';
 document.getElementById('res').innerHTML=line+'<p><b>CGPA x 25 estimate only:</b> '+(c*25).toFixed(1)+'% (not the HEC figure)</p>'+pline+sem}
 document.querySelectorAll('input').forEach(function(e){e.addEventListener('input',calc)});calc();</script>
-<script defer src="/assets/hani.js"></script></body></html>
+<script defer src="/assets/hani.js"></script><button id="haniBtn" type="button" aria-label="Chat with Hani" style="position:fixed;right:16px;bottom:18px;z-index:70;background:linear-gradient(125deg,#2563eb,#0e9f8a);color:#fff;border:0;border-radius:999px;padding:13px 20px;font-size:1rem;font-weight:700;box-shadow:0 10px 28px rgba(37,99,235,.4);cursor:pointer;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">💬 Hani</button><script>document.getElementById("haniBtn").addEventListener("click",function(){if(window.HaniChat){window.HaniChat.open()}});</script></body></html>

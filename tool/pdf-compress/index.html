@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0e7c86">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <style>html{background:#f6f8fa}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10202e}header.site{background:#fff;border-bottom:1px solid #e2e9ee}.hero{background:linear-gradient(125deg,#4c1d95,#2563eb 62%,#0e9f8a);color:#fff;border-radius:18px}</style>
-<link rel="stylesheet" href="/assets/style.css?v=32">
+<link rel="stylesheet" href="/assets/style.css?v=33">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Compress PDF", "description": "Reduce a PDF's file size toward a target in KB or MB, right in your browser.", "url": "https://toolsphere.site/tool/pdf-compress/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolsphere.site/"}, {"@type": "ListItem", "position": 2, "name": "Document Tools", "item": "https://toolsphere.site/tools/"}, {"@type": "ListItem", "position": 3, "name": "Compress PDF", "item": "https://toolsphere.site/tool/pdf-compress/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my compressed PDF still above the target?", "acceptedAnswer": {"@type": "Answer", "text": "There is a floor below which pages become unreadable, and many-page documents hit it sooner. Try a slightly higher target if the portal allows, split the document and compress the parts, or rescan the original pages at a lower resolution before compressing again."}}, {"@type": "Question", "name": "Will the text still be selectable after compression?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each page becomes an image inside the new PDF, so copying text and clicking links stop working. That is fine for portal uploads of scans, but keep your original file for anything you may need to search, quote or edit later."}}, {"@type": "Question", "name": "What target size should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Match the portal's stated limit with a small safety margin, aim for 480 KB against a 500 KB cap, since systems measure kilobytes slightly differently. Avoid going far below the limit, because every extra reduction costs readability in stamps, signatures and small print."}}]}]</script>
 <meta property="og:image" content="https://toolsphere.site/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -44,9 +44,9 @@
       <a href="/calculators/">Calculators</a>
       <a href="/tools/" class="hide-m">All Tools</a>
       <a href="/articles/">Articles</a>
-      <a href="/prompts/" class="nav-prompts">Prompts</a>
       <a href="/about/" class="hide-m">About</a>
       <a href="/contact/" class="hide-m">Contact</a>
+      <a href="/prompts/">Prompts</a>
       <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" title="Dark / light mode">🌙</button>
     </nav>
   </div>
@@ -61,13 +61,13 @@
     </div>
     <div>
       <h4>Featured tools</h4>
-      <a href="/tool/word-counter/">Word Counter</a>
-      <a href="/tool/image-compressor/">Image Compressor</a>
-      <a href="/tool/photo-to-pdf/">Photo to PDF</a>
-      <a href="/tool/qr-generator/">QR Code Generator</a>
-      <a href="/tool/password-generator/">Password Generator</a>
-      <a href="/tool/emi/">EMI Calculator</a>
+      <a href="/tool/resize-to-kb/">Compress Image to Exact KB</a>
+      <a href="/tool/passport-photo/">Passport Photo Maker</a>
+      <a href="/tool/signature-resize/">Signature Resizer</a>
+      <a href="/tool/background-changer/">Photo Background Changer</a>
       <a href="/tool/gratuity/">UAE Gratuity Calculator</a>
+      <a href="/tool/uae-final-settlement/">UAE Final Settlement Calculator</a>
+      <a href="/tool/pakistan-salary-tax/">Pakistan Salary Tax Calculator</a>
     </div>
     <div>
       <h4>Categories</h4>
@@ -109,6 +109,6 @@
 <div class="toast" id="toast" role="status"></div>
 
 <script defer src="/assets/guides.js?v=2"></script>
-<script defer src="/assets/app.js?v=30"></script>
+<script defer src="/assets/app.js?v=31"></script>
 </body>
 </html>
