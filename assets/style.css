@@ -232,3 +232,11 @@ nav.main a.nav-prompts.current,nav.main a.current{color:var(--accent)!important;
 .tool-head h1,.hero h1,.sec-head h2{overflow-wrap:break-word;padding-left:2px}
 .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 .cat-img{object-fit:contain;background:var(--surface)}
+
+/* mobile overflow + Hani overlap fix 23 Dec 2026 */
+img,canvas,video{max-width:100%;height:auto}
+.tool-layout,.tool-main,.tool-side,.panel,.guide,.prose,.article-body{min-width:0;overflow-wrap:break-word}
+.cat-img{max-width:100%}
+#qrOut img,#qrOut canvas{max-width:100%}
+table{display:block;overflow-x:auto;max-width:100%}
+@media(max-width:640px){#haniBtn{padding:9px 14px!important;font-size:.9rem!important;right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important}body{padding-bottom:76px}.wrap{padding:0 12px}.panel{padding:14px 12px}}
