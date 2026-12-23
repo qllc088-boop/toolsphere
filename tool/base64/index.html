@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#0e7c86">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <style>html{background:#f6f8fa}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10202e}header.site{background:#fff;border-bottom:1px solid #e2e9ee}.hero{background:linear-gradient(125deg,#4c1d95,#2563eb 62%,#0e9f8a);color:#fff;border-radius:18px}</style>
-<link rel="stylesheet" href="/assets/style.css?v=34">
+<link rel="stylesheet" href="/assets/style.css?v=35">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Base64 Encode / Decode", "description": "Encode text to Base64 or decode Base64 back to text, Unicode-safe.", "url": "https://toolsphere.site/tool/base64/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolsphere.site/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Design", "item": "https://toolsphere.site/tools/"}, {"@type": "ListItem", "position": 3, "name": "Base64 Encode / Decode", "item": "https://toolsphere.site/tool/base64/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Base64 a safe way to hide a password?", "acceptedAnswer": {"@type": "Answer", "text": "No. Base64 is an encoding, not encryption, and decoding needs no key. Anyone who sees the string can recover the original instantly, so use proper hashing for passwords and real encryption with a secret key for anything that must stay private."}}, {"@type": "Question", "name": "Why does my encoded text end with equals signs?", "acceptedAnswer": {"@type": "Answer", "text": "The equals signs are padding. Base64 works in groups of three bytes producing four characters, and padding fills the final group when the input length is not a multiple of three. Keep them when copying, because some decoders reject strings without correct padding."}}, {"@type": "Question", "name": "Why did my decoded Urdu or emoji text turn into strange symbols?", "acceptedAnswer": {"@type": "Answer", "text": "That happens when text was encoded as raw bytes in one character set and decoded in another. This tool encodes text as UTF-8 first, so Urdu, Arabic, Chinese and emoji survive the round trip as long as both sides use the same Unicode-safe method."}}]}]</script>
 <meta property="og:image" content="https://toolsphere.site/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -108,6 +108,6 @@
 <div class="toast" id="toast" role="status"></div>
 
 <script defer src="/assets/guides.js?v=2"></script>
-<script defer src="/assets/app.js?v=31"></script>
+<script defer src="/assets/app.js?v=32"></script>
 </body>
 </html>
